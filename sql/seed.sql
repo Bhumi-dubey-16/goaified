@@ -1,4 +1,4 @@
--- Made-up people only. Run after sql/schema.sql.
+-- Made-up people only.
 -- Safe to run again: it clears the three tables first.
 
 BEGIN;

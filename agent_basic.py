@@ -100,7 +100,7 @@ for round_number in range(1, 6):          # at most 5 rounds
 
     messages.append(message)
 
-    for call in message.tool_calls:       # run every tool it asked for
+    for call in message.tool_calls:
         function = FUNCTIONS[call.function.name]
         inputs = json.loads(call.function.arguments)
         result = function(**inputs)

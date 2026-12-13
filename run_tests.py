@@ -1,11 +1,6 @@
-"""Runs the 10 test questions through safe_ask and saves the real answers.
-
-Run:  uv run run_tests.py
-It prints each answer and saves everything to test_results.md for the README.
-"""
 from guardrails import REFUSE_ATTACK, REFUSE_OFF_TOPIC, safe_ask
 
-# (question, what should happen, a check that the answer matches)
+# (question, expected behaviour, check on the answer)
 TESTS = [
     ("How many sick leaves do I get in a year?", "Answer with source",
      lambda a: "10" in a and "Source" in a),
